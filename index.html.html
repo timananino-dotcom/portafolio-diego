@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diego Timana Niño | Arquitecto</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Montserrat', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+header h1{
+font-size:18px;
+letter-spacing:2px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#c9a227;
+}
+
+section{
+min-height:100vh;
+padding:120px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#c9a227;
+}
+
+.hero p{
+max-width:600px;
+color:#cfcfcf;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.btn{
+padding:12px 28px;
+background:#c9a227;
+color:black;
+border:none;
+text-decoration:none;
+font-weight:600;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:50px;
+}
+
+.card{
+background:#1a1a1a;
+padding:25px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#242424;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#c9a227;
+}
+
+.card p{
+color:#bfbfbf;
+font-size:14px;
+line-height:1.5;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+color:#777;
+}
+
+@media(max-width:768px){
+.hero h2{
+font-size:32px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>DIEGO TIMANA NIÑO</h1>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#sobre">Sobre mí</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h2>Arquitectura que <span>conecta espacios</span> y personas</h2>
+<p>Bachiller en Arquitectura con experiencia en diseño arquitectónico, interiorismo, construcción e instalaciones eléctricas y sanitarias. Apasionado por el diseño funcional, sostenible y contemporáneo.</p>
+<a href="#proyectos" class="btn">Ver Proyectos</a>
+</section>
+
+<section id="sobre">
+<h2>Sobre mí</h2>
+<p style="margin-top:20px; max-width:700px; color:#cfcfcf; line-height:1.7;">
+Me llamo Diego, tengo 25 años y soy bachiller en Arquitectura. Disfruto tanto el trabajo de campo como el de oficina. Busco constantemente mejorar mis habilidades y dar lo mejor de mí en cada proyecto, generando soluciones funcionales, modernas y sostenibles.
+</p>
+</section>
+
+<section id="proyectos">
+<h2>Proyectos Destacados</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Conjunto Residencial LOREM (2020)</h3>
+<p>Proyecto de 450 viviendas en Trujillo. Diseño bioclimático con sistema aporticado y estructura metálica en volados. Integración urbana y área comercial estratégica.</p>
+</div>
+
+<div class="card">
+<h3>Colegio San Jacinto (2022)</h3>
+<p>Infraestructura educativa para 720 alumnos en Catacaos. Diseño con ventilación cruzada, iluminación natural y sistema estructural aporticado.</p>
+</div>
+
+<div class="card">
+<h3>Centro Cultural Morropón (2023)</h3>
+<p>Proyecto cultural para 1,351 usuarios. Espacios de formación, difusión y promoción cultural con identidad local y sistema estructural en concreto armado.</p>
+</div>
+
+<div class="card">
+<h3>Vivienda Maldonado (2024)</h3>
+<p>Vivienda unifamiliar contemporánea con concreto expuesto, madera y amplios ventanales para integración natural.</p>
+</div>
+
+<div class="card">
+<h3>Multifamiliar Valdiviezo (2025)</h3>
+<p>Vivienda multifamiliar en esquina urbana. Diseño compacto, ventilación natural optimizada y fachada con identidad visual marcada.</p>
+</div>
+
+<div class="card">
+<h3>Proyectos de Fachadas (2025)</h3>
+<p>Diseño contemporáneo con volúmenes puros, líneas limpias y uso estratégico de materiales como concreto, vidrio y madera.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p style="margin-top:20px;">📞 948 618 931</p>
+<p>✉️ timananino@gmail.com</p>
+</section>
+
+<footer>
+© 2026 - Diego Timana Niño | Portafolio Profesional
+</footer>
+
+</body>
+</html>
